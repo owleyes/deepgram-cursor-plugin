@@ -1,0 +1,27 @@
+---
+description: Best practices when working with audio files in the project
+globs: "**/*.{wav,mp3,mp4,m4a,ogg,flac,webm,aac,wma,amr}"
+alwaysApply: false
+---
+
+# Audio File Handling
+
+When working with audio files in this project:
+
+## Supported Formats
+
+Deepgram accepts: WAV, MP3, MP4, M4A, OGG, FLAC, WebM, AAC, WMA, AMR.
+
+## Best Practices
+
+- **Prefer URLs over local files** when the audio is already hosted — avoids uploading large files.
+- **Sample rate:** 16kHz or higher for best STT accuracy.
+- **Channels:** Mono is preferred for single-speaker audio. Multi-channel is fine for meetings.
+- **File size:** There is no strict limit, but files over 2 hours may take longer to process.
+- **Encoding:** Uncompressed (WAV) or lossless (FLAC) gives the best accuracy. MP3 is fine for most use cases.
+
+## Transcription Tips
+
+- Set `language` explicitly if the audio is not in English.
+- Enable `diarize: true` for multi-speaker audio.
+- Use `keywords` to boost recognition of domain-specific terms.

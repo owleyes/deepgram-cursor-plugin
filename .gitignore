@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+.DS_Store
+
+# Keep build/ committed so users don't need TypeScript toolchain
+# !mcp-server/build/

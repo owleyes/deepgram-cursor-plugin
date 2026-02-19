@@ -1,0 +1,34 @@
+{
+  "name": "deepgram-audio-ai",
+  "displayName": "Deepgram Audio AI",
+  "version": "1.0.0",
+  "description": "Speech-to-text, text-to-speech, and audio intelligence powered by Deepgram — available as MCP tools, skills, rules, and commands.",
+  "author": "anoopdawar",
+  "license": "MIT",
+  "icon": "assets/logo.png",
+  "mcpServers": {
+    "deepgram": {
+      "command": "node",
+      "args": ["mcp-server/build/index.js"],
+      "env": {
+        "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+      }
+    }
+  },
+  "skills": [
+    "skills/transcribe-meeting/SKILL.md",
+    "skills/generate-speech/SKILL.md",
+    "skills/analyze-audio-sentiment/SKILL.md"
+  ],
+  "rules": [
+    "rules/deepgram-api-key.mdc",
+    "rules/audio-file-handling.mdc"
+  ],
+  "agents": [
+    "agents/audio-engineer.md"
+  ],
+  "commands": [
+    "commands/transcribe.md",
+    "commands/speak.md"
+  ]
+}

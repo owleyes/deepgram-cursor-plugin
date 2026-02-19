@@ -1,0 +1,24 @@
+---
+description: Guidance for configuring the Deepgram API key
+globs:
+alwaysApply: true
+---
+
+# Deepgram API Key
+
+The Deepgram MCP tools require a `DEEPGRAM_API_KEY` environment variable.
+
+## Setup
+
+1. Sign up at https://console.deepgram.com/ (free tier includes $200 credit).
+2. Create an API key in the Deepgram Console under **Settings > API Keys**.
+3. Set the environment variable:
+   - **Cursor MCP config:** Add `"DEEPGRAM_API_KEY": "your-key"` to the MCP server's `env` block.
+   - **Shell:** `export DEEPGRAM_API_KEY="your-key"`
+   - **`.env` file:** `DEEPGRAM_API_KEY=your-key`
+
+## Security
+
+- Never commit API keys to version control.
+- Use Cursor's environment variable support or a `.env` file (gitignored).
+- Deepgram keys can be scoped to specific permissions — create a key with only the permissions you need.
